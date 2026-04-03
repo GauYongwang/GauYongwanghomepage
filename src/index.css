@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Newsreader", ui-serif, Georgia, serif;
+  --font-display: "Manrope", sans-serif;
+  --font-mono: "Space Grotesk", ui-monospace, monospace;
+
+  --color-primary: #002046;
+  --color-secondary: #48626e;
+  --color-tertiary: #381800;
+  --color-accent: #f77d03;
+  --color-surface: #f4faff;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-slate-900 font-sans antialiased;
+  }
+}
